@@ -1,0 +1,23 @@
+# Keil 编译产物
+MDK-ARM/homework3task1/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/startup_stm32f103xb.lst
+
+# Keil 用户配置
+*.uvguix.*
+*.bak
+*.dep
+
+# CMSIS 里用不到的大件
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/docs/
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
